@@ -24,3 +24,6 @@ obj/
 ## Dependencies
 packages/
 NuGetFallbackFolder/
+
+## Local reference material (copyrighted, not redistributed)
+reference/
